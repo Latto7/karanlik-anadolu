@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Karanlık Anadolu — Anadolu'nun kadim karanlığından ilham alan özgün kısa korku filmleri üreten bağımsız sinema stüdyosu. Senaryo geliştirme, atmosfer tasarımı, sinematik görsel anlatı.">
+  <meta name="theme-color" content="#080808">
+  <meta property="og:title" content="Karanlık Anadolu — Kısa Korku Sineması">
+  <meta property="og:description" content="Anadolu'nun kadim karanlığından yükselen özgün sinematik anlatılar.">
+  <meta property="og:type" content="website">
+  <title>Karanlık Anadolu — Kısa Korku Sineması</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Film Grain Overlay -->
+  <div class="grain" aria-hidden="true">
+    <svg width="100%" height="100%">
+      <filter id="grain-filter">
+        <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+      <rect width="100%" height="100%" filter="url(#grain-filter)"/>
+    </svg>
+  </div>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Ana gezinme">
+    <div class="nav-inner">
+      <a href="#hero" class="kra-mark" aria-label="Ana sayfa">KRA</a>
+      <div class="nav-links">
+        <a href="#hero" class="nav-link">Ana Sayfa</a>
+        <a href="#hakkimizda" class="nav-link">Hakkımızda</a>
+        <a href="#projeler" class="nav-link">Projeler</a>
+        <a href="#iletisim" class="nav-link">İletişim</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menüyü aç/kapat" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="#hero" class="mobile-menu-link">Ana Sayfa</a>
+    <a href="#hakkimizda" class="mobile-menu-link">Hakkımızda</a>
+    <a href="#projeler" class="mobile-menu-link">Projeler</a>
+    <a href="#iletisim" class="mobile-menu-link">İletişim</a>
+  </div>
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section id="hero" class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-bg-overlay" aria-hidden="true"></div>
+    <div class="hero-content">
+      <span class="section-label hero-label">Kısa Korku Sineması</span>
+      <h1 class="hero-title display-text">Karanlık Anadolu</h1>
+      <p class="hero-subtitle">Anadolu'nun kadim karanlığından yükselen<br>özgün sinematik anlatılar.</p>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">
+      <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MANIFESTO
+       ============================================================ -->
+  <section id="manifesto" class="section manifesto">
+    <div class="container container--narrow">
+      <hr class="manifesto-rule reveal-line">
+      <p class="manifesto-text reveal">
+        Her hikâye bir karanlıktan doğar. Biz o karanlığı Anadolu'nun kadim topraklarında arıyoruz&hairsp;—&hairsp;unutulmuş köylerin sessizliğinde, eski masalların gölgesinde, yıldızsız gecelerin derinliğinde.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       HAKKIMIZDA (ABOUT)
+       ============================================================ -->
+  <section id="hakkimizda" class="section about">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Studio -->
+        <div class="about-main">
+          <span class="section-label reveal">Hakkımızda</span>
+          <h2 class="display-text reveal">Stüdyo</h2>
+          <p class="body-text reveal">
+            Karanlık Anadolu, Anadolu coğrafyasının derin folklorik katmanlarından beslenen özgün korku anlatıları geliştiren bağımsız bir kısa film stüdyosudur.
+          </p>
+          <p class="body-text reveal">
+            Çalışmalarımızın merkezinde senaryo geliştirme, atmosfer tasarımı ve sinematik görsel anlatı yer alır. Yapay zekâ destekli üretim süreçlerini, geleneksel hikâye anlatıcılığının disipliniyle birleştiren kontrollü bir yöntem izliyoruz.
+          </p>
+          <p class="body-text reveal">
+            Her projemiz, kavramsal derinlik ve görsel mükemmellik arasındaki dengeyi arar. Amacımız korku türünü Anadolu'nun kendine özgü karanlık estetiğiyle yeniden yorumlamak ve bu türe özgün bir ses katmaktır.
+          </p>
+        </div>
+
+        <!-- Founder -->
+        <div class="about-founder">
+          <div class="founder-card reveal">
+            <span class="founder-label">Kurucu · Yaratıcı Yönetmen</span>
+            <h3 class="founder-name">Latif Pekcan</h3>
+            <p class="body-text">
+              Senaryo yazımı, görsel yönetmenlik ve sinematik yapım süreçlerinin kesişiminde çalışan bir yaratıcı yönetmen. Özgün korku konseptleri geliştirir, anlatı dünyaları kurar ve kontrollü bir üretim hattı aracılığıyla kısa formda korku sineması üretir.
+            </p>
+            <p class="body-text">
+              Pekcan'ın çalışmaları, Anadolu folklorunun karanlık katmanlarını çağdaş sinema diliyle buluşturur. Her projede atmosferin baskınlığı, sessizliğin gücü ve görsel dilin mutlak kontrolü öncelik taşır.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROJELER (PROJECTS)
+       ============================================================ -->
+  <section id="projeler" class="section projects">
+    <div class="container container--wide">
+      <div class="projects-header">
+        <span class="section-label reveal">Projeler</span>
+        <h2 class="display-text reveal">Seçili İşler</h2>
+      </div>
+
+      <div class="project-list">
+
+        <!-- Project 01 -->
+        <article class="project-card reveal">
+          <div class="project-visual">
+            <div class="project-cover project-cover--1">
+              <img class="project-cover-inner" src="Public/1.png" alt="Sessiz Toprak">
+              <span class="project-cover-label">I</span>
+            </div>
+            <a href="https://www.instagram.com/karanlikanadolu/reel/DYdm5JsIOvG/" target="_blank" rel="noopener noreferrer" class="embed-placeholder" aria-label="Instagram'da izle — Sessiz Toprak">
+              <div class="embed-icon">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><polygon points="9.5,7.5 16.5,12 9.5,16.5" stroke-linejoin="round"/></svg>
+              </div>
+              <span class="embed-label">Instagram'da İzle</span>
+            </a>
+          </div>
+          <div class="project-content">
+            <span class="project-number">01</span>
+            <h3 class="project-title">Sessiz Toprak</h3>
+            <p class="project-description body-text">
+              Bir Anadolu köyünde toprak altından yükselen sesler, köylüleri geçmişle yüzleşmeye zorlar. Sessizliğin en çok korkuttuğu yer.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Folklorik Korku</span>
+              <span class="tag-separator">·</span>
+              <span class="tag">Köy</span>
+              <span class="tag-separator">·</span>
+              <span class="tag">Atmosfer</span>
+            </div>
+          </div>
+        </article>
+
+        <hr class="project-divider reveal-line">
+
+        <!-- Project 02 -->
+        <article class="project-card reveal">
+          <div class="project-visual">
+            <div class="project-cover project-cover--2">
+              <img class="project-cover-inner" src="Public/2.jpeg" alt="Ayna Gecesi">
+              <span class="project-cover-label">II</span>
+            </div>
+            <a href="https://www.instagram.com/karanlikanadolu/reel/DVK6oRvjF1A/" target="_blank" rel="noopener noreferrer" class="embed-placeholder" aria-label="Instagram'da izle — Ayna Gecesi">
+              <div class="embed-icon">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><polygon points="9.5,7.5 16.5,12 9.5,16.5" stroke-linejoin="round"/></svg>
+              </div>
+              <span class="embed-label">Instagram'da İzle</span>
+            </a>
+          </div>
+          <div class="project-content">
+            <span class="project-number">02</span>
+            <h3 class="project-title">Ayna Gecesi</h3>
+            <p class="project-description body-text">
+              Yıldızsız bir gecede, terk edilmiş bir evdeki aynalar birer birer kararmaya başlar. Her kararan ayna, bir hatırayı sonsuza dek siler.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Psikolojik Gerilim</span>
+              <span class="tag-separator">·</span>
+              <span class="tag">Gece</span>
+              <span class="tag-separator">·</span>
+              <span class="tag">Yalnızlık</span>
+            </div>
+          </div>
+        </article>
+
+        <hr class="project-divider reveal-line">
+
+        <!-- Project 03 -->
+        <article class="project-card reveal">
+          <div class="project-visual">
+            <div class="project-cover project-cover--3">
+              <div class="project-cover-inner"></div>
+              <div class="coming-soon-overlay">
+                <span class="coming-soon-label">Yakında</span>
+              </div>
+              <span class="project-cover-label">III</span>
+            </div>
+            <div class="coming-soon">
+              <span class="coming-soon-label">Yakında</span>
+              <span class="coming-soon-sub">Karanlık Anadolu Serisi</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-number">03</span>
+            <h3 class="project-title">Duman</h3>
+            <p class="project-description body-text">
+              Dağ köyünü saran sis hiç dağılmaz. Köylüler sisin içinde kaybolan insanların geri döndüğünü fark eder&hairsp;—&hairsp;ama değişmiş olarak.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Atmosferik Korku</span>
+              <span class="tag-separator">·</span>
+              <span class="tag">Sis</span>
+              <span class="tag-separator">·</span>
+              <span class="tag">Dönüşüm</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SÜREÇ (PROCESS)
+       ============================================================ -->
+  <section id="surec" class="section process">
+    <div class="container">
+      <div class="process-header">
+        <span class="section-label reveal">Süreç</span>
+        <h2 class="display-text reveal">Yapım Metodolojisi</h2>
+      </div>
+
+      <div class="process-grid reveal-stagger">
+
+        <div class="process-step reveal">
+          <span class="process-number">01</span>
+          <h3 class="process-title">Kavram</h3>
+          <p class="process-text">
+            Her proje bir kavramla başlar. Anadolu'nun folklorik katmanlarından, karanlık anlatı geleneklerinden ve çağdaş korku estetiğinden beslenen özgün fikirler geliştiriyoruz.
+          </p>
+        </div>
+
+        <div class="process-step reveal">
+          <span class="process-number">02</span>
+          <h3 class="process-title">Senaryo</h3>
+          <p class="process-text">
+            Kavram, titizlikle işlenmiş bir senaryoya dönüşür. Atmosfer, diyalog ve görsel dil bir arada tasarlanır; her sahne anlatının bütünlüğüne hizmet eder.
+          </p>
+        </div>
+
+        <div class="process-step reveal">
+          <span class="process-number">03</span>
+          <h3 class="process-title">Görsel Üretim</h3>
+          <p class="process-text">
+            Senaryoyu sinematik bir görsel dile çeviriyoruz. Yapay zekâ destekli araçları geleneksel sinema disipliniyle harmanlayan kontrollü bir süreç izliyoruz.
+          </p>
+        </div>
+
+        <div class="process-step reveal">
+          <span class="process-number">04</span>
+          <h3 class="process-title">Son Biçim</h3>
+          <p class="process-text">
+            Her kare, her ses, her kesme noktası özenle değerlendirilir. Nihai ürün, atmosferin ve anlatının kusursuz birliğidir.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       İLETİŞİM (CONTACT)
+       ============================================================ -->
+  <section id="iletisim" class="section contact">
+    <div class="container container--narrow">
+      <span class="section-label reveal">İletişim</span>
+      <h2 class="display-text reveal">Birlikte<br>Çalışalım</h2>
+      <p class="body-text reveal">
+        İş birliği, proje teklifi veya herhangi bir konu için bizimle iletişime geçin.
+      </p>
+      <a href="mailto:kra-iletisim@kalivo.com.tr" class="contact-email reveal" id="contact-email">
+        kra-iletisim@kalivo.com.tr
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-mark">KRA</span>
+        <span class="footer-copy">© <span class="current-year">2026</span> Karanlık Anadolu. Tüm hakları saklıdır.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
